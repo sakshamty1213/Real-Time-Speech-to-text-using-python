@@ -1,0 +1,1 @@
+SpeechRecognition>=3.10.0\npyaudio>=0.2.11\n
